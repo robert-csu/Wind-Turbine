@@ -26,12 +26,12 @@ LDR + IR remote -> Arduino controller -> USB serial -> Python bridge -> Firebase
 
 ## Build and run
 
-The GitHub Actions workflow currently compiles the sketch for **Arduino Uno**. The earlier project description identified an **Arduino Mega 2560**; confirm which board matches the physical build before relying on the CI target or wiring instructions.
+The physical build uses an **Arduino Mega 2560**. GitHub Actions currently compiles for Arduino Uno, so its target should be aligned with the hardware before treating CI results as validation for the Mega.
 
-From the repository root, the CI compile target is:
+Compile locally for the physical board from the repository root:
 
 ```sh
-arduino-cli compile --fqbn arduino:avr:uno WindTurbine
+arduino-cli compile --fqbn arduino:avr:mega WindTurbine
 ```
 
 To use the data path, connect the board over serial, install the Python bridge's `pyserial` and `firebase-admin` dependencies, configure a Firebase service-account file named `serviceAccountKey.json`, then run:
