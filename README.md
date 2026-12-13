@@ -26,7 +26,7 @@ LDR + IR remote -> Arduino controller -> USB serial -> Python bridge -> Firebase
 
 ## Build and run
 
-The physical build uses an **Arduino Mega 2560**. GitHub Actions currently compiles for Arduino Uno, so its target should be aligned with the hardware before treating CI results as validation for the Mega.
+The physical build and GitHub Actions compile target are both **Arduino Mega 2560**. CI validates compilation, not physical hardware behavior.
 
 Compile locally for the physical board from the repository root:
 

@@ -28,7 +28,6 @@ jobs:
           arduino-cli lib install "AccelStepper"   # Turbine (stepper motor)
           arduino-cli lib install "IRremote"        # IRReader
           arduino-cli lib install "Servo"           # ServoController
-          arduino-cli lib install "NewPing"         # UltraSonicSensor
 
       - name: Compile sketch
         run: |
