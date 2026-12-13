@@ -32,4 +32,4 @@ jobs:
 
       - name: Compile sketch
         run: |
-          arduino-cli compile --fqbn arduino:avr:uno ./WindTurbine
+          arduino-cli compile --fqbn arduino:avr:mega ./WindTurbine
